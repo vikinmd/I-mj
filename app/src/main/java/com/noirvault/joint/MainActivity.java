@@ -3,6 +3,7 @@ package com.noirvault.joint;
 import android.app.AlertDialog;
 import android.os.Bundle;
 import android.text.InputType;
+import android.view.View;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
@@ -86,6 +87,8 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(this, "I&M Virtual Debit •••• 4821 active", Toast.LENGTH_SHORT).show());
         findViewById(R.id.btnStatement).setOnClickListener(v -> jumpToTransactionsLive());
         findViewById(R.id.bannerSalary).setOnClickListener(v ->
+                Toast.makeText(this, "I&M Salary Account linked to Victor & Spencer", Toast.LENGTH_SHORT).show());
+        findViewById(R.id.btnGetStarted).setOnClickListener(v ->
                 Toast.makeText(this, "I&M Salary Account linked to Victor & Spencer", Toast.LENGTH_SHORT).show());
         findViewById(R.id.btnProfile).setOnClickListener(v ->
                 Toast.makeText(this, "Joint Account: Victor & Spencer", Toast.LENGTH_SHORT).show());
