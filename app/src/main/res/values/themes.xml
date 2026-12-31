@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.NoirVault" parent="Theme.AppCompat.NoActionBar">
-        <item name="android:windowBackground">@color/bg_dark</item>
-        <item name="android:statusBarColor">@color/bg_dark</item>
-        <item name="android:navigationBarColor">@color/bg_dark</item>
+    <style name="Theme.NoirVault" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/im_navy_mid</item>
+        <item name="colorPrimaryDark">@color/im_navy_dark</item>
+        <item name="colorAccent">@color/im_navy_accent</item>
+        <item name="android:statusBarColor">@color/im_navy_dark</item>
+        <item name="android:navigationBarColor">@color/card_white</item>
+        <item name="android:windowBackground">@color/bg_canvas</item>
     </style>
 </resources>
