@@ -103,4 +103,29 @@ public class MainActivity extends AppCompatActivity {
     private void refreshHeader() {
         tvTxHeader.setText("Transaction History (" + rows.size() + ")");
     }
-    
+
+    private void seedTransactions() {
+        String[] names = {
+            "Brian Otieno", "Faith Wanjiku", "Kevin Mwangi", "Mercy Chebet",
+            "Dennis Kiprop", "Sharon Achieng", "Ian Kamau", "Beatrice Njoroge",
+            "Caleb Mutua", "Linet Moraa", "Allan Ochieng", "Purity Wambui",
+            "George Karanja", "Esther Nyambura", "Collins Kiplagat", "Diana Akinyi",
+            "Samuel Kariuki", "Joy Jepchumba", "Felix Omondi", "Grace Makena"
+        };
+        int[] dailyCounts = {11, 10, 12, 10, 11, 12, 10, 11, 10, 12, 11, 10, 12, 10, 11};
+        int nameIndex = 0;
+
+        for (int day = 31; day >= 15; day--) {
+            String label = (day == 31) ? "Today (Dec 31)"
+                         : (day == 30) ? "Yesterday (Dec 30)"
+                         : "Dec " + day;
+            int count = (day >= 30) ? 2 : dailyCounts[31 - day - 2];
+
+            for (int i = 0; i < count; i++) {
+                String sender = names[(nameIndex + day) % names.length];
+                nameIndex++;
+                rows.add(label + " • " + sender + "  +KES 30.00");
+            }
+        }
+    }
+}
